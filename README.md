@@ -6,6 +6,9 @@ L'AI OS est un dossier que tu ouvres dans VS Code. Une fois ouvert, tu discutes 
 
 Aucune compétence technique requise. Si tu sais installer un logiciel et copier-coller, tu sais l'installer.
 
+> [!NOTE]
+> Cet AI OS a été conçu par **Thomas Berton**, fondateur de l'agence **Azuro AI**. Tous mes liens (chaîne YouTube, communauté, agence) sont en bas de ce guide, section [Créé par Thomas Berton](#créé-par-thomas-berton).
+
 ---
 
 ## Sommaire
@@ -18,6 +21,7 @@ Aucune compétence technique requise. Si tu sais installer un logiciel et copier
 - [La mémoire](#la-mémoire)
 - [En cas de souci](#en-cas-de-souci)
 - [Pour aller plus loin](#pour-aller-plus-loin)
+- [Créé par Thomas Berton](#créé-par-thomas-berton)
 
 ---
 
@@ -229,6 +233,25 @@ C'est normal : ce skill a besoin d'une clé API. Soit tu l'ajoutes dans `.env` (
 - **Activer la mémoire vectorielle** : voir [docs/MEMORY-UPGRADE.md](docs/MEMORY-UPGRADE.md).
 - **Comprendre l'architecture** : voir [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - **Guide de démarrage détaillé** : voir [docs/SETUP.md](docs/SETUP.md).
+
+---
+
+## Créé par Thomas Berton
+
+Cet AI OS, c'est moi qui l'ai conçu. Je suis **Thomas Berton**, fondateur de l'agence **Azuro AI**. Je forme et j'accompagne au quotidien sur l'IA et Claude Code, sur ma chaîne YouTube et dans mes communautés.
+
+Si tu veux aller plus loin :
+
+- **Ma chaîne YouTube** (tutos Claude Code + AIOS, le meilleur endroit pour démarrer) : [youtube.com/@thomasbssh](https://youtube.com/@thomasbssh)
+- **Me suivre sur LinkedIn** : [Thomas Berton](https://www.linkedin.com/in/thomas-berton-563894196/)
+- **Le Club IA, gratuit** (la communauté pour débuter) : [skool.com/le-club-ia](https://skool.com/le-club-ia)
+- **Le Club IA VIP** (hackathons, programme de certification, accompagnements) : [skool.com/le-club-ia-vip](https://skool.com/le-club-ia-vip)
+
+### Travailler avec moi
+
+- **Mon agence, Azuro AI** : on met en place l'IA sur mesure dans ton business. [azuro-ai.com](https://azuro-ai.com)
+- **La version hébergée de l'AIOS** (branchée 24/7, gérée pour toi, pilotable depuis ton téléphone) : [azuro-ai.com/aios](https://azuro-ai.com/aios)
+- **Une question, un projet ?** Écris-moi en DM sur LinkedIn, ou passe par [azuro-ai.com/contact](https://azuro-ai.com/contact).
 
 ---
 
